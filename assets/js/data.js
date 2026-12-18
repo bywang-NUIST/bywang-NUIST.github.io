@@ -54,10 +54,10 @@ window.PROFILE_DATA = {
       service: "学术兼职与荣誉",
       copyBib: "引用 BibTeX",
       copied: "已复制",
-      totalPubs: "IEEE 收录论文",
-      totalCites: "IEEE 引用次数",
-      journalCount: "权威期刊",
-      patentCount: "发明专利",
+      // totalPubs: "IEEE 收录论文",
+      // totalCites: "IEEE 引用次数",
+      // journalCount: "权威期刊",
+      // patentCount: "发明专利",
       footerNote: "个人学术主页 · 部署于 GitHub Pages (bywang.github.io)"
     },
     work: [
