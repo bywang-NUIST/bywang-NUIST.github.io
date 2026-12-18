@@ -62,18 +62,18 @@
     $("#lang-toggle").textContent = currentLang === "zh" ? "English" : "中文";
 
     // Stats bar
-    const statsItems = [
-      { num: data.stats.totalPapers, label: d.labels.totalPubs },
-      { num: data.stats.journalPapers, label: d.labels.journalCount },
-      { num: `${data.stats.citations}+`, label: d.labels.totalCites },
-      { num: data.stats.patents, label: d.labels.patentCount }
-    ];
-    $("#stats-bar").innerHTML = statsItems
-      .map(
-        (s) =>
-          `<div class="stat-card"><div class="stat-num">${s.num}</div><div class="stat-label">${s.label}</div></div>`
-      )
-      .join("");
+    // const statsItems = [
+    //   { num: data.stats.totalPapers, label: d.labels.totalPubs },
+    //   { num: data.stats.journalPapers, label: d.labels.journalCount },
+    //   { num: `${data.stats.citations}+`, label: d.labels.totalCites },
+    //   { num: data.stats.patents, label: d.labels.patentCount }
+    // ];
+    // $("#stats-bar").innerHTML = statsItems
+    //   .map(
+    //     (s) =>
+    //       `<div class="stat-card"><div class="stat-num">${s.num}</div><div class="stat-label">${s.label}</div></div>`
+    //   )
+    //   .join("");
 
     // Bio
     $("#bio-content").innerHTML = d.bio.map((p) => `<p>${p}</p>`).join("");
