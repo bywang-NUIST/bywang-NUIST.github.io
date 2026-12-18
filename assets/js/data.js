@@ -2,13 +2,13 @@ window.PROFILE_DATA = {
   domain: "https://bywang.github.io",
   ieeeAuthorUrl: "https://ieeexplore.ieee.org/author/37088916167",
   email: "bywang@nuist.edu.cn",
-  stats: {
-    totalPapers: 19,
-    journalPapers: 12,
-    conferencePapers: 7,
-    citations: 95,
-    patents: 2
-  },
+  // stats: {
+  //   totalPapers: 19,
+  //   journalPapers: 12,
+  //   conferencePapers: 7,
+  //   citations: 95,
+  //   patents: 2
+  // },
   zh: {
     name: "汪冰滢",
     nameEn: "Bingying Wang",
