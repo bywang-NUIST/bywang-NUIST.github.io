@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>汪冰滢 (Bingying Wang) · 南京信息工程大学</title>
+  <meta name="description" content="汪冰滢（Bingying Wang），南京信息工程大学电子与信息工程学院讲师、IEEE Member，研究方向为车联网资源分配、接入层协议设计与车载边缘计算。" />
+  <link rel="canonical" href="https://bywang.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&family=Source+Serif+4:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到正文</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">汪</span>
+        <span class="brand-text">
+          <strong id="brand-name">汪冰滢</strong>
+          <small>Bingying Wang · NUIST</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#about" data-nav="about">个人简介</a>
+        <a href="#experience" data-nav="experience">教育与工作</a>
+        <a href="#publications" data-nav="publications">学术论文</a>
+        <a href="#projects" data-nav="projects">科研项目</a>
+        <a href="#patents" data-nav="patents">发明专利</a>
+        <a href="#service" data-nav="service">学术兼职</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-btn" type="button" aria-label="Switch language">EN / 中文</button>
+        <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+      </div>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav hidden" aria-label="移动端导航">
+      <a href="#about" data-nav="about">个人简介</a>
+      <a href="#experience" data-nav="experience">教育与工作</a>
+      <a href="#publications" data-nav="publications">学术论文</a>
+      <a href="#projects" data-nav="projects">科研项目</a>
+      <a href="#patents" data-nav="patents">发明专利</a>
+      <a href="#service" data-nav="service">学术兼职</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section id="top" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-info">
+          <div class="hero-logo-wrap">
+            <img src="assets/nuist-logo.png" alt="南京信息工程大学 NUIST" class="nuist-logo" />
+          </div>
+          <h1 id="hero-name" class="hero-title">汪冰滢 <span class="hero-title-sub">Bingying Wang</span></h1>
+          <p id="hero-role" class="hero-role"></p>
+          <p id="hero-affiliation" class="hero-affiliation"></p>
+          <p id="hero-team" class="hero-team"></p>
+
+          <div id="hero-tags" class="tag-list"></div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label" data-label="email">电子邮箱</span>
+              <a id="hero-email" href="mailto:bywang@nuist.edu.cn">bywang@nuist.edu.cn</a>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label" data-label="address">通讯地址</span>
+              <span id="hero-location">江苏省南京市宁六路219号</span>
+            </div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#publications" data-nav="publications">查看学术论文</a>
+            <a class="btn btn-outline" href="https://ieeexplore.ieee.org/author/37088916167" target="_blank" rel="noopener" data-label="ieeeProfile">IEEE Xplore 主页 ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-photo-col">
+          <div class="photo-frame">
+            <img src="assets/avatar.jpg" alt="汪冰滢 个人照片" class="avatar-img" />
+          </div>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-bar" id="stats-bar"></div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-nav="about">个人简介</h2>
+          <span class="section-en">Biography</span>
+        </div>
+        <div id="bio-content" class="prose-box"></div>
+      </div>
+    </section>
+
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-nav="experience">教育与工作</h2>
+          <span class="section-en">Experience &amp; Education</span>
+        </div>
+
+        <div class="exp-grid">
+          <div class="exp-col">
+            <h3 class="sub-heading" data-label="work">工作经历</h3>
+            <div id="work-list" class="timeline"></div>
+          </div>
+          <div class="exp-col">
+            <h3 class="sub-heading" data-label="education">教育经历</h3>
+            <div id="edu-list" class="timeline"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="publications" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-label="publications">学术论文</h2>
+          <span class="section-en">Publications</span>
+        </div>
+        <p id="pub-subtitle" class="section-desc"></p>
+
+        <div class="pub-controls">
+          <div id="pub-filters" class="filter-group" role="tablist"></div>
+          <div class="search-box">
+            <input id="pub-search" type="search" placeholder="按标题、期刊/会议、年份或合作者检索..." aria-label="检索论文" />
+          </div>
+        </div>
+
+        <div id="pub-list" class="pub-list"></div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <div class="two-col-sections">
+          <div>
+            <div class="section-head">
+              <h2 class="section-title" data-label="projects">科研项目</h2>
+              <span class="section-en">Grants</span>
+            </div>
+            <div id="project-list" class="card-stack"></div>
+          </div>
+
+          <div id="patents">
+            <div class="section-head">
+              <h2 class="section-title" data-label="patents">发明专利</h2>
+              <span class="section-en">Patents</span>
+            </div>
+            <div id="patent-list" class="card-stack"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="service" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-label="service">学术兼职与荣誉</h2>
+          <span class="section-en">Academic Service</span>
+        </div>
+        <div id="service-list" class="service-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-note">个人学术主页 · 部署于 GitHub Pages (bywang.github.io)</p>
+      <p>© <span id="footer-year"></span> Bingying Wang (汪冰滢) · <a href="https://bywang.github.io">bywang.github.io</a></p>
+    </div>
+  </footer>
+
+  <div id="bib-modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="bib-modal-title">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="bib-modal-title">BibTeX 引用格式</h3>
+        <button type="button" class="modal-close" data-close-modal aria-label="关闭">✕</button>
+      </div>
+      <pre id="bib-code" class="bib-code"></pre>
+      <div class="modal-footer">
+        <button id="bib-copy-btn" type="button" class="btn btn-primary">复制 BibTeX</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
